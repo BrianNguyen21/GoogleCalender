@@ -1,0 +1,6 @@
+@echo off
+echo Starting Google Calendar Frontend Server...
+cd /d "C:\Users\TobinH\Desktop\GoogleCalender\frontend"
+echo 🚀 Starting React development server...
+npm start
+pause
